@@ -1,0 +1,8 @@
+
+{
+  "name": "Baccarat Betting Automator",
+  "description": "A professional-grade automation dashboard and simulator for Baccarat betting strategies, featuring dual-streak logic, bankroll management, and real-time performance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

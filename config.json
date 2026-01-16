@@ -1,0 +1,53 @@
+{
+    "credentials": [
+        {
+            "userId": "user1",
+            "password": "password123"
+        },
+        {
+            "userId": "user2",
+            "password": "password123"
+        }
+    ],
+    "site_url": "https://www.betonline.ag/casino/games/live-casino",
+    "live_casino_url": "https://www.betonline.ag/casino/games/live-casino",
+    "startingBankroll": 1000,
+    "minBankrollThreshold": 50,
+    "totalHandsLimit": 300,
+    "playTimeMinutes": 60,
+    "restoreTimeMinutes": 30,
+    "reshuffleReset": true,
+    "check_interval": 3,
+    "primary": {
+        "streakStart": 4,
+        "betOn": "PLAYER",
+        "bettingArray": [
+            5,
+            15,
+            30,
+            75,
+            null,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+        ]
+    },
+    "secondary": {
+        "streakStart": 6,
+        "betOn": "BANKER",
+        "bettingArray": [
+            5,
+            15,
+            30,
+            75,
+            null
+        ]
+    }
+}
